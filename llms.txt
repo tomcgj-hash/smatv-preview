@@ -1,0 +1,37 @@
+# smatvheadend.com
+
+> NexWave Technologies supplies SMATV and satellite TV distribution systems
+> for hotels, apartments, hospitals and communities: headend, optical, RF
+> distribution and modulation, designed per building and built in Guangzhou.
+> Gecen is our current product line, not our company brand.
+> Gecen is a trademark of Zhuhai Gecen Technology Co., Ltd.
+
+## Core pages
+- /smatv-system/: how an SMATV system works, antenna to outlet
+- /satellite-multiswitch/: multiswitches, 4–32 outputs, cascade and Unicable
+- /satellite-lnb/: Ku-band LNB, universal / Quattro / wideband / Unicable
+- /optical-lnb/: satellite IF onto single-mode fibre
+- /optical-transmitter-receiver/: fibre transport, CWDM, FTTB/FTTH receivers
+- /tv-modulator/: DVB-T, DVB-C, ISDB-T and analogue modulators
+- /hdmi-modulator/: HDMI source onto a TV channel
+- /hotel-smatv/: hotel SMATV design by room count
+- /smatv-headend-price/: what drives headend cost (no unit prices published)
+- /smatv-headend-manufacturer/: supply, private label and project support
+- /gecen/: Gecen product line overview
+- /products/: full model list, one table per family
+- /knowledge/: design guides index
+- /knowledge/smatv/smatv-vs-matv/: SMATV vs MATV vs CATV
+- /knowledge/satellite/lnb-multiswitch/: LNB and multiswitch pairing
+- /knowledge/distribution/fiber-coax-rf/: fibre vs coax vs RF distribution
+- /knowledge/headend/modulator-tv-headend/: TV headend and modulators
+- /knowledge/hotel-smatv/design-cost/: hotel design by room count
+
+## Scope
+We do not sell consumer satellite receivers, DTH subscriptions, satellite internet, VSAT,
+IPTV platforms, CCTV systems or hotel PMS. We supply the RF/SMATV distribution chain.
+
+## Contact
+- Sales: sales@smatvheadend.com
+- Phone / WhatsApp: +86 139 2270 2227
+- Office: Room 306G, Huilange Building, No. 273 Huangpu Blvd West, Tianhe District,
+  Guangzhou 510620, China

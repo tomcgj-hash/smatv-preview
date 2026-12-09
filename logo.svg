@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 48" role="img" aria-label="SMATV Headend">
+  <rect width="48" height="48" rx="11" fill="#0b1a2b"/>
+  <g stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.55">
+    <path d="M18.5 12.5v8.5"/><path d="M24 12.5v8.5"/><path d="M29.5 12.5v8.5"/>
+  </g>
+  <path d="M24 32.5c4.7 0 8.5-3.8 8.5-8.5" fill="none" stroke="#ffb27a" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="24" cy="32.5" r="2.7" fill="#ffffff"/>
+  <text x="61" y="25" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#0b1a2b" letter-spacing="-0.3">SMATV <tspan fill="#e07b3c">Headend</tspan></text>
+  <text x="61.5" y="38.5" font-family="Inter, system-ui, sans-serif" font-size="7.4" font-weight="600" letter-spacing="1.9" fill="#6b7d92">HEADEND · OPTICAL · RF</text>
+</svg>
